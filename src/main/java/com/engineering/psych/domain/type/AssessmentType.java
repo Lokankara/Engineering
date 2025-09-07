@@ -1,0 +1,10 @@
+package com.engineering.psych.domain.type;
+
+public enum AssessmentType {
+    INITIAL_DESIGN_ASSESSMENT,
+    PROTOTYPE_EVALUATION,
+    PRE_DEPLOYMENT_ASSESSMENT,
+    POST_IMPLEMENTATION_REVIEW,
+    PERIODIC_AUDIT,
+    INCIDENT_INVESTIGATION
+}

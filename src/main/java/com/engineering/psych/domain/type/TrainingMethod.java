@@ -1,0 +1,7 @@
+package com.engineering.psych.domain.type;
+
+public enum TrainingMethod {
+    VISUAL_SIMULATIONS, DIAGRAMS_DEMONSTRATIONS,
+    VERBAL_INSTRUCTIONS, GROUP_DISCUSSIONS,
+    HANDS_ON_PRACTICE, PHYSICAL_SIMULATIONS
+}

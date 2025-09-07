@@ -1,0 +1,14 @@
+package com.engineering.psych.domain.type;
+
+public enum MachineType {
+    COMPUTER_SYSTEM,
+    CONTROL_SYSTEM,
+    SENSOR_SYSTEM,
+    ACTUATOR_SYSTEM,
+    COMMUNICATION_SYSTEM,
+    DISPLAY_SYSTEM,
+    INPUT_SYSTEM,
+    STORAGE_SYSTEM,
+    PROCESSING_SYSTEM,
+    NETWORK_SYSTEM
+}
